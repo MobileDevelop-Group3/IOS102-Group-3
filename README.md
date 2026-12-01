@@ -195,9 +195,9 @@ The following GIF demonstrates the CampusSpot application, including its login f
 
 ![CampusSpot Demo](Current%20Status%20(1).gif)
 
-### Completed Demo Day Prep Video
+### Completed Demo Day Video
 
-[Demo Prep Video](https://youtube.com/shorts/Cu1QT25VZb8)
+[Demo Video](https://youtu.be/UjSHQVOBuuc)
 
 **Pending:** Final presentation, presented by all the members.
 
